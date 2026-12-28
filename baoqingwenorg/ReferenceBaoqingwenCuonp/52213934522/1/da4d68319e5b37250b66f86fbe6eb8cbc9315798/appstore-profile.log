@@ -1,0 +1,5 @@
+Bundle ID 资源匹配：com.bible.faith.clue -> W5N3YXTN7C
+证书查询结果：1 个 [ 'DISTRIBUTION' ]
+签名 profile 新建：bundleId=com.bible.faith.clue profile=appstore-com.bible.faith.clue-20261228030322010 [id=A6X5HNT39B] uuid=5e50b08b-b2d3-457d-be02-edb6f1cc1b21
+签名明细：主应用 ReferenceBaoqingwenCuonp (com.bible.faith.clue) App ID 已注册，已自动创建描述文件。能力不匹配，工程要求：Keychain Sharing、Push Notifications、Associated Domains、Time Sensitive Notifications、App Groups（group.com.wen.qin）
+Error: 签名预检失败（3 项）：主应用 ReferenceBaoqingwenCuonp (com.bible.faith.clue) 描述文件缺少 Push Notifications权限（aps-environment） | 主应用 ReferenceBaoqingwenCuonp (com.bible.faith.clue) 描述文件缺少 Associated Domains权限（com.apple.developer.associated-domains） | 主应用 ReferenceBaoqingwenCuonp (com.bible.faith.clue) 描述文件缺少 Time Sensitive Notifications权限（com.apple.developer.usernotifications.time-sensitive） | 签名明细：主应用 ReferenceBaoqingwenCuonp (com.bible.faith.clue) App ID 已注册，已自动创建描述文件。能力不匹配，工程要求：Keychain Sharing、Push Notifications、Associated Domains、Time Sensitive Notifications、App Groups（group.com.wen.qin）
