@@ -1,0 +1,1 @@
+签名预检失败（1 项）：主应用 ReferenceBaoqingwenCuonp (com.bible.faith.clue) 描述文件缺少 Associated Domains权限（com.apple.developer.associated-domains） | 签名明细：主应用 ReferenceBaoqingwenCuonp (com.bible.faith.clue) App ID 已注册，已自动创建描述文件。能力不匹配，工程要求：Associated Domains、App Groups（group.com.wen.qin）、Keychain Sharing 
